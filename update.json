@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "notes": "Checks that updates arrive properly",
-  "apk": "juniper-4.apk",
-  "sha256": "eb6b87fd9b97449a30b1abfdce35e28afab109d7a8d3cbe0a9b430143e09c3a2"
+  "versionCode": 5,
+  "notes": "Import a whole folder of PDFs at once",
+  "apk": "juniper-5.apk",
+  "sha256": "1a20ae4c730f3bfc4ac18029eb7136629fbd7ba709d7dba730b0674e14352038"
 }
