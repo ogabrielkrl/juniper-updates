@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "notes": "Folders you can open, page previews and a cleaner shelf. Import your folder again to put notes back in place.",
-  "apk": "juniper-6.apk",
-  "sha256": "022e53252e057e0efaa6cf5040f022bb34f279e6a13e7f1947c643ef85e1d9ae"
+  "versionCode": 7,
+  "notes": "Select notebooks and whole folders to trash or move them together, and empty the trash in one go.",
+  "apk": "juniper-7.apk",
+  "sha256": "a0a077d96bf503fa64256bcd50026add284afa66892aaa58a5f3b47025d9fa5e"
 }
