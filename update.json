@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "notes": "Search, trash, photos, typed text, new pens and a better eraser",
-  "apk": "juniper-3.apk",
-  "sha256": "2005bcc9e91f1414e2333683e374f7b8da73048c6cf81b8a81e944cc9a5d735c"
+  "versionCode": 4,
+  "notes": "Checks that updates arrive properly",
+  "apk": "juniper-4.apk",
+  "sha256": "eb6b87fd9b97449a30b1abfdce35e28afab109d7a8d3cbe0a9b430143e09c3a2"
 }
