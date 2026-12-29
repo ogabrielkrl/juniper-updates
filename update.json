@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "notes": "Import .cnote backups: a whole folder at once, with handwriting, typed text and photos still editable.",
-  "apk": "juniper-9.apk",
-  "sha256": "4e9cf50a18206eb8bfd4e008877453b70ae0dacfa8446015de00f27eb2f3c7df"
+  "versionCode": 10,
+  "notes": "Fixes .cnote notes that wrongly showed as damaged or password-protected. Import your backup folder again to bring them in.",
+  "apk": "juniper-10.apk",
+  "sha256": "4c8bbe2fb44e893f6f53735e18ed132e0aeebe84d35922f2aab0ae6978efb247"
 }
