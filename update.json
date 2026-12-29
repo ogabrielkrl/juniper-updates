@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "notes": "Import a whole folder of PDFs at once",
-  "apk": "juniper-5.apk",
-  "sha256": "1a20ae4c730f3bfc4ac18029eb7136629fbd7ba709d7dba730b0674e14352038"
+  "versionCode": 6,
+  "notes": "Folders you can open, page previews and a cleaner shelf. Import your folder again to put notes back in place.",
+  "apk": "juniper-6.apk",
+  "sha256": "022e53252e057e0efaa6cf5040f022bb34f279e6a13e7f1947c643ef85e1d9ae"
 }
