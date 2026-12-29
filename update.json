@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "notes": "Select notebooks and whole folders to trash or move them together, and empty the trash in one go.",
-  "apk": "juniper-7.apk",
-  "sha256": "a0a077d96bf503fa64256bcd50026add284afa66892aaa58a5f3b47025d9fa5e"
+  "versionCode": 8,
+  "notes": "A calmer look in white and light blue.",
+  "apk": "juniper-8.apk",
+  "sha256": "45ab670e279d3a7663cfe37a2664c78800c5cc6c12f6ae531e7bda385f73d103"
 }
