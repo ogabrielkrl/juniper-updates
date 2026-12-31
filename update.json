@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "notes": "Flashcards are here. Open Flashcards in the side menu to make decks, write on the front and back, and study with Learn. All your notes stay as they are.",
-  "apk": "juniper-11.apk",
-  "sha256": "960bba1532d7fb247ab63342de4c4598479180bf1762bf0f3d332ef2cc1fa469"
+  "versionCode": 12,
+  "notes": "Smooth scrolling through all pages, Word and many more files, a full color wheel, covers, papers, stickers and themes, and text boxes you place with a finger or pen. Also fixes a bug where double-tapping a note could lose new writing. All your notes stay as they are.",
+  "apk": "juniper-12.apk",
+  "sha256": "8e9e293164ff6efc73a4cb51737ae6fad3215aee9421dfd01dd4aba6ee68b222"
 }
